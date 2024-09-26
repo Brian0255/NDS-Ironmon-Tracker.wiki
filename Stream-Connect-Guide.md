@@ -97,6 +97,8 @@ If done correctly, the Tracker should establish a connection after a few seconds
 
 By default, the Streamerbot application folder contains a "data" folder which is used to share data between Streamerbot and the Tracker. If you want to use a different folder located elsewhere on your computer, you can create an Action in Streamerbot to override this. The below import code will create a new Action for you with a trigger and a sub-action.
 
+**Note:** You may have this override action already, if so, you can skip the steps 1-2 below.
+
 ### Setup
 1. On Streamerbot, click the "Import" button near the top
 2. Copy/paste the below import code, then click "Import"
