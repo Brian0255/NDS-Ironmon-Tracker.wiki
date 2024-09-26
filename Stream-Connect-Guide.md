@@ -95,9 +95,15 @@ If done correctly, the Tracker should establish a connection after a few seconds
 # Connection Folder Override
 **Note:** This override is completely optional. You don't need to use it unless you want to change which folder the Tracker & Streamerbot use to communicate with each other.
 
-By default, the Streamerbot application folder contains a "data" folder which is used to share data between Streamerbot and the Tracker. If you want to use a different folder located elsewhere on your computer, you can create an Action in Streamerbot to override this.
+By default, the Streamerbot application folder contains a "data" folder which is used to share data between Streamerbot and the Tracker. If you want to use a different folder located elsewhere on your computer, you can create an Action in Streamerbot to override this. The below import code will create a new Action for you with a trigger and a sub-action.
 
-This will create a new Action for you with a trigger and a sub-action. Double-click the sub-action to change the override value, replacing "NONE" with the full folder path to the folder you wish to use.
+### Setup
+1. On Streamerbot, click the "Import" button near the top
+2. Copy/paste the below import code, then click "Import"
+3. Click the newly created "Connection Data Folder" action
+4. Double-click the "Set global" sub-action to change the override value
+5. Replace the text "NONE" with the full folder path to the folder you wish to use
+6. Finally, restart Streamerbot for the change to take effect
 
 ![Subactions](https://i.imgur.com/fttXKw0.png)
 
