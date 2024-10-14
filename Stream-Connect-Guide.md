@@ -51,6 +51,8 @@ To use the Stream Connect feature, you'll need to do the following. Read on thro
    3. Click on *any* `.json` file in that folder and hit OK.
    4. Example: `\Documents\Streamer.bot-x64-0.1.19\data\`
 
+![Streamer.bot Data Folder](https://github.com/user-attachments/assets/ff26fbf5-51c8-4e9b-aac0-558e2901d917)
+
 ![Stream-Connect-Overlay](https://github.com/user-attachments/assets/08a371d1-4fd0-432a-9056-d816a8035a48)
 
 ## Connect the Tracker
